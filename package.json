@@ -1,0 +1,28 @@
+{
+  "name": "aw-goals",
+  "version": "0.1.0",
+  "description": "Goals and limits for ActivityWatch, shown inside its own dashboard",
+  "author": "Tejas Dhamecha (https://github.com/notanmay)",
+  "type": "module",
+  "bin": {
+    "aw-goals": "bin/aw-goals.js"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "web"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "activitywatch",
+    "goals",
+    "time-tracking",
+    "productivity"
+  ],
+  "license": "MIT"
+}
