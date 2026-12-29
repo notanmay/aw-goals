@@ -8,6 +8,14 @@ Goals and limits for [ActivityWatch](https://activitywatch.net), shown inside it
 
 Each goal shows how far along you are, whether you're keeping pace, and what the time was spent on. Your data stays in ActivityWatch on your computer.
 
+<img src="https://raw.githubusercontent.com/notanmay/aw-goals/main/docs/dashboard.png" width="800" alt="The ActivityWatch Activity view with a Goals column. Each goal has a progress ring and a status, such as on track or behind.">
+
+Click a goal to see where the time went:
+
+<img src="https://raw.githubusercontent.com/notanmay/aw-goals/main/docs/goal.png" width="560" alt="An open LeetCode goal at 22h 21m of 40h, with a pie chart of time by window title.">
+
+(The screenshots use made-up data.)
+
 ## Install
 
 You need ActivityWatch and Node 18 or newer.
@@ -36,6 +44,10 @@ To update, run `npx aw-goals@latest install` and reload the page.
 Your goals are kept in ActivityWatch's settings, so they come back if you install again.
 
 ## Goals
+
+Click **Add goal**, or the pencil on a goal to change it.
+
+<img src="https://raw.githubusercontent.com/notanmay/aw-goals/main/docs/form.png" width="480" alt="The goal form, with a name, a time, what to track and a timeline.">
 
 | Choose   | Options                                                                   |
 | -------- | ------------------------------------------------------------------------- |
