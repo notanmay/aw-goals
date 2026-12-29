@@ -24,5 +24,9 @@
     "time-tracking",
     "productivity"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/notanmay/aw-goals.git"
+  }
 }
